@@ -1432,6 +1432,69 @@ var ptx_lunr_docs = [
   "body": "  Determine fixed point(s) and corresponding stability for the following differential equation. Show all work.    "
 },
 {
+  "id": "quiz_documents-10",
+  "level": "1",
+  "url": "quiz_documents-10.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz 9 - MTH 305 - Regan",
+  "body": " Quiz 9 - MTH 305 - Regan   This quiz covers regression models, and retakes on Markov chains, and multiple equation ODE models, their fixed point(s), and stability. Read all DIRECTIONS carefully. Good luck!    The following components will be related to regression models and understanding their output.     The image below is a fitted line plot displaying the relationship between semiconductor electron mobility and the natural log of the density for real experimental data. This is polynomial regression and has an value of . The second part of the image below is a graph of the residual error between the fit and the real data. Based on these graphs, do you consider this a good model for the data? Explain.   Sample polynomial regression.       For a multiple linear regression model, we use multiple inputs, or features, for the fitting of the data. Consider the fit equation for Penguin data of After completing the regression, the model output the following:   Sample multiple linear regression.   What do the first two numbers of the output array mean? Using these numbers, what can you conclude about the impact of the bill length and bill depth on body mass? If the is 0.467, what do you think of the model? Explain.      Based on the following linear regression, what do you expect to be the approximate body mass of a penguin with a bill length of 56 mm?   Linear regression for bill length vs. body mass of palmer penguin data.         Retake of Markov chains:     Consider the following description related to predicting the weather each day. If today is a clear day, then tomorrow has a 60% chance of being a clear day. If today is a rainy day, then tomorrow has a 70% chance of being a rainy day.     Create the appropriate probability transition matrix.      Without being told the initial state, would you be able to determine the chance that it is rainy on day 365? Explain the process you would use and why you are able to do this.        Last Retake of 2D ODE Models:     Find the fixed point(s) for the following system of differential equations.   Determine the stability of one of the fixed points. Note: just need to state whether it is stable\/unstable if you don't know specifics (e.g., spiral sink). Show all work.  Remember, the stability is based on the eigenvalues of the Jacobian matrix where the trace, , and determinant, , give the eigenvalues of      "
+},
+{
+  "id": "quiz_documents-10-2-1",
+  "level": "2",
+  "url": "quiz_documents-10.html#quiz_documents-10-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "DIRECTIONS "
+},
+{
+  "id": "quiz_documents-10-2-2",
+  "level": "2",
+  "url": "quiz_documents-10.html#quiz_documents-10-2-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The following components will be related to regression models and understanding their output.     The image below is a fitted line plot displaying the relationship between semiconductor electron mobility and the natural log of the density for real experimental data. This is polynomial regression and has an value of . The second part of the image below is a graph of the residual error between the fit and the real data. Based on these graphs, do you consider this a good model for the data? Explain.   Sample polynomial regression.       For a multiple linear regression model, we use multiple inputs, or features, for the fitting of the data. Consider the fit equation for Penguin data of After completing the regression, the model output the following:   Sample multiple linear regression.   What do the first two numbers of the output array mean? Using these numbers, what can you conclude about the impact of the bill length and bill depth on body mass? If the is 0.467, what do you think of the model? Explain.      Based on the following linear regression, what do you expect to be the approximate body mass of a penguin with a bill length of 56 mm?   Linear regression for bill length vs. body mass of palmer penguin data.     "
+},
+{
+  "id": "quiz_documents-10-3-1",
+  "level": "2",
+  "url": "quiz_documents-10.html#quiz_documents-10-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Retake of Markov chains: "
+},
+{
+  "id": "quiz_documents-10-3-2",
+  "level": "2",
+  "url": "quiz_documents-10.html#quiz_documents-10-3-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Consider the following description related to predicting the weather each day. If today is a clear day, then tomorrow has a 60% chance of being a clear day. If today is a rainy day, then tomorrow has a 70% chance of being a rainy day.     Create the appropriate probability transition matrix.      Without being told the initial state, would you be able to determine the chance that it is rainy on day 365? Explain the process you would use and why you are able to do this.    "
+},
+{
+  "id": "quiz_documents-10-4-1",
+  "level": "2",
+  "url": "quiz_documents-10.html#quiz_documents-10-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Last Retake of 2D ODE Models: "
+},
+{
+  "id": "quiz_documents-10-4-2",
+  "level": "2",
+  "url": "quiz_documents-10.html#quiz_documents-10-4-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Find the fixed point(s) for the following system of differential equations.   Determine the stability of one of the fixed points. Note: just need to state whether it is stable\/unstable if you don't know specifics (e.g., spiral sink). Show all work.  Remember, the stability is based on the eigenvalues of the Jacobian matrix where the trace, , and determinant, , give the eigenvalues of    "
+},
+{
   "id": "final_project-2",
   "level": "1",
   "url": "final_project-2.html",
