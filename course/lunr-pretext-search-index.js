@@ -1555,7 +1555,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Final Retake of Quiz 7 - MTH 305 - Regan",
-  "body": " Final Retake of Quiz 7 - MTH 305 - Regan  This quiz covers multiple equation ODE models, their fixed point(s), and stability. Read all DIRECTIONS carefully. Good luck!    Find the fixed point(s) for the following system of differential equations.   Determine the stability of one of the fixed points. Note: just need to state whether it is stable\/unstable if you don't know specifics (e.g., spiral sink). Show all work.  Remember, the stability is based on the eigenvalues of the Jacobian matrix where the trace, , and determinant, , give the eigenvalues of       Consider the following phase portrait with 4 plotted fixed points.   Graph of 4 fixed points and the phase portrait for a competing species model.   Determine the stability of each of the four fixed points. Choose an initial condition that will end at a stable fixed point. Justify your responses.    "
+  "body": " Final Retake of Quiz 7 - MTH 305 - Regan  This quiz covers multiple equation ODE models, their fixed point(s), and stability. Read all DIRECTIONS carefully. Good luck!    Find the fixed point(s) for the following system of differential equations.   Determine the stability of one of the fixed points. Note: just need to state whether it is stable\/unstable if you don't know specifics (e.g., spiral sink). Show all work.  Remember, the stability is based on the eigenvalues of the Jacobian matrix where the trace, , and determinant, , give the eigenvalues of     "
 },
 {
   "id": "quiz_documents-13-2",
@@ -1574,15 +1574,6 @@ var ptx_lunr_docs = [
   "number": "1",
   "title": "",
   "body": "  Find the fixed point(s) for the following system of differential equations.   Determine the stability of one of the fixed points. Note: just need to state whether it is stable\/unstable if you don't know specifics (e.g., spiral sink). Show all work.  Remember, the stability is based on the eigenvalues of the Jacobian matrix where the trace, , and determinant, , give the eigenvalues of    "
-},
-{
-  "id": "quiz_documents-13-4",
-  "level": "2",
-  "url": "quiz_documents-13.html#quiz_documents-13-4",
-  "type": "Worksheet Exercise",
-  "number": "2",
-  "title": "",
-  "body": "  Consider the following phase portrait with 4 plotted fixed points.   Graph of 4 fixed points and the phase portrait for a competing species model.   Determine the stability of each of the four fixed points. Choose an initial condition that will end at a stable fixed point. Justify your responses.   "
 },
 {
   "id": "quiz_documents-14",
