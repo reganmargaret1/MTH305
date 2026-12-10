@@ -47,26 +47,4 @@
         </statement>
     </exercise>
 
-    <exercise workspace="2in">
-        <statement>
-            <p>
-                Consider the following phase portrait with 4 plotted fixed
-                points.
-            </p>
-
-            <image source="images/07quiz-1.png" width="60%">
-                <shortdescription>
-                    Graph of 4 fixed points and the phase portrait for a
-                    competing species model.
-                </shortdescription>
-            </image>
-
-            <p>
-                Determine the stability of each of the four fixed points.
-                Choose an initial condition that will end at a stable fixed
-                point.
-                Justify your responses.
-            </p>
-        </statement>
-    </exercise>
 </worksheet>
