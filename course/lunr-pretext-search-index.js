@@ -1495,6 +1495,150 @@ var ptx_lunr_docs = [
   "body": "  Find the fixed point(s) for the following system of differential equations.   Determine the stability of one of the fixed points. Note: just need to state whether it is stable\/unstable if you don't know specifics (e.g., spiral sink). Show all work.  Remember, the stability is based on the eigenvalues of the Jacobian matrix where the trace, , and determinant, , give the eigenvalues of    "
 },
 {
+  "id": "quiz_documents-11",
+  "level": "1",
+  "url": "quiz_documents-11.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Retake of Quiz 3 - MTH 305",
+  "body": " Final Retake of Quiz 3 - MTH 305  This quiz covers sensitivity of mathematical models. Read all DIRECTIONS carefully. Good luck!    Suppose is a constant that represents the annual interest rate for an investment. Your account balance is given by where is the initial investment and is the number of years you invest.     Determine the sensitivity function that captures the sensitivity of the account balance, , to changes in the annual interest rate, .      What is the sensitivity when , and ? Interpret the meaning of your calculation in the context of the scenario.      What conclusions can you make about how confident we can be in the output of this model?     "
+},
+{
+  "id": "quiz_documents-11-2",
+  "level": "2",
+  "url": "quiz_documents-11.html#quiz_documents-11-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "DIRECTIONS "
+},
+{
+  "id": "quiz_documents-11-3",
+  "level": "2",
+  "url": "quiz_documents-11.html#quiz_documents-11-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Suppose is a constant that represents the annual interest rate for an investment. Your account balance is given by where is the initial investment and is the number of years you invest.     Determine the sensitivity function that captures the sensitivity of the account balance, , to changes in the annual interest rate, .      What is the sensitivity when , and ? Interpret the meaning of your calculation in the context of the scenario.      What conclusions can you make about how confident we can be in the output of this model?    "
+},
+{
+  "id": "quiz_documents-12",
+  "level": "1",
+  "url": "quiz_documents-12.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Retake of Quiz 5 - MTH 305 - Regan",
+  "body": " Final Retake of Quiz 5 - MTH 305 - Regan  This quiz covers optimization of mathematical models. Read all DIRECTIONS carefully. Good luck!    You are constructing a box for your cat to sleep in. The plush material for the square bottom of the box costs per square foot and the material for the sides costs per square foot. You need a box with volume 4 cubic feet. Find the dimensions of the box that minimize cost. Use to represent the length of the side of the box.    "
+},
+{
+  "id": "quiz_documents-12-2",
+  "level": "2",
+  "url": "quiz_documents-12.html#quiz_documents-12-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "DIRECTIONS "
+},
+{
+  "id": "quiz_documents-12-3",
+  "level": "2",
+  "url": "quiz_documents-12.html#quiz_documents-12-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  You are constructing a box for your cat to sleep in. The plush material for the square bottom of the box costs per square foot and the material for the sides costs per square foot. You need a box with volume 4 cubic feet. Find the dimensions of the box that minimize cost. Use to represent the length of the side of the box.   "
+},
+{
+  "id": "quiz_documents-13",
+  "level": "1",
+  "url": "quiz_documents-13.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Retake of Quiz 7 - MTH 305 - Regan",
+  "body": " Final Retake of Quiz 7 - MTH 305 - Regan  This quiz covers multiple equation ODE models, their fixed point(s), and stability. Read all DIRECTIONS carefully. Good luck!    Find the fixed point(s) for the following system of differential equations.   Determine the stability of one of the fixed points. Note: just need to state whether it is stable\/unstable if you don't know specifics (e.g., spiral sink). Show all work.  Remember, the stability is based on the eigenvalues of the Jacobian matrix where the trace, , and determinant, , give the eigenvalues of       Consider the following phase portrait with 4 plotted fixed points.   Graph of 4 fixed points and the phase portrait for a competing species model.   Determine the stability of each of the four fixed points. Choose an initial condition that will end at a stable fixed point. Justify your responses.    "
+},
+{
+  "id": "quiz_documents-13-2",
+  "level": "2",
+  "url": "quiz_documents-13.html#quiz_documents-13-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "DIRECTIONS "
+},
+{
+  "id": "quiz_documents-13-3",
+  "level": "2",
+  "url": "quiz_documents-13.html#quiz_documents-13-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find the fixed point(s) for the following system of differential equations.   Determine the stability of one of the fixed points. Note: just need to state whether it is stable\/unstable if you don't know specifics (e.g., spiral sink). Show all work.  Remember, the stability is based on the eigenvalues of the Jacobian matrix where the trace, , and determinant, , give the eigenvalues of    "
+},
+{
+  "id": "quiz_documents-13-4",
+  "level": "2",
+  "url": "quiz_documents-13.html#quiz_documents-13-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Consider the following phase portrait with 4 plotted fixed points.   Graph of 4 fixed points and the phase portrait for a competing species model.   Determine the stability of each of the four fixed points. Choose an initial condition that will end at a stable fixed point. Justify your responses.   "
+},
+{
+  "id": "quiz_documents-14",
+  "level": "1",
+  "url": "quiz_documents-14.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Retake of Quiz 8 - MTH 305 - Regan",
+  "body": " Final Retake of Quiz 8 - MTH 305 - Regan  This quiz covers Markov chains. Read all DIRECTIONS carefully. Good luck!    A state diagram for a simple example is shown in the figure below, using a directed graph to picture the state transitions. The states represent whether a hypothetical stock market is exhibiting a bull market, bear market, or stagnant market trend during a given week. According to the figure, a bull week is followed by another bull week of the time, a bear week of the time, and a stagnant week the other of the time. Label the state space such that column 1 = bull, column 2 = bear, and column 3 = stagnant.     Create the appropriate probability transition matrix.      Without being told the initial state, would you be able to determine the chance that it is a bull market on some week of the year? Explain the process you would use and why you are able to do this.      What is the meaning of each component of the steady-state vector in the context of the problem?     "
+},
+{
+  "id": "quiz_documents-14-2",
+  "level": "2",
+  "url": "quiz_documents-14.html#quiz_documents-14-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "DIRECTIONS "
+},
+{
+  "id": "quiz_documents-14-3",
+  "level": "2",
+  "url": "quiz_documents-14.html#quiz_documents-14-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A state diagram for a simple example is shown in the figure below, using a directed graph to picture the state transitions. The states represent whether a hypothetical stock market is exhibiting a bull market, bear market, or stagnant market trend during a given week. According to the figure, a bull week is followed by another bull week of the time, a bear week of the time, and a stagnant week the other of the time. Label the state space such that column 1 = bull, column 2 = bear, and column 3 = stagnant.     Create the appropriate probability transition matrix.      Without being told the initial state, would you be able to determine the chance that it is a bull market on some week of the year? Explain the process you would use and why you are able to do this.      What is the meaning of each component of the steady-state vector in the context of the problem?    "
+},
+{
+  "id": "quiz_documents-15",
+  "level": "1",
+  "url": "quiz_documents-15.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Retake of Quiz 9 - MTH 305 - Regan",
+  "body": " Final Retake of Quiz 9 - MTH 305 - Regan  This quiz covers regression models. Read all DIRECTIONS carefully. Good luck!    The following components will be related to regression models and understanding their output.     The image below is a fitted line plot displaying the relationship between semiconductor electron mobility and the natural log of the density for real experimental data. This is polynomial regression and has an value of . The second part of the image below is a graph of the residual error between the fit and the real data. Based on these graphs, do you consider this a good model for the data? Explain.   Sample polynomial regression.       For a multiple linear regression model, we use multiple inputs, or features, for the fitting of the data. Consider the fit equation for Penguin data of After completing the regression, the model output the following:   Sample multiple linear regression.   What do the first two numbers of the output array mean? Using these numbers, what can you conclude about the impact of the bill length and bill depth on body mass? If the is 0.467, what do you think of the model? Explain.      Based on the following linear regression, what do you expect to be the approximate body mass of a penguin with a bill length of 56 mm?   Linear regression for bill length vs. body mass of palmer penguin data.      "
+},
+{
+  "id": "quiz_documents-15-2",
+  "level": "2",
+  "url": "quiz_documents-15.html#quiz_documents-15-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "DIRECTIONS "
+},
+{
+  "id": "quiz_documents-15-3",
+  "level": "2",
+  "url": "quiz_documents-15.html#quiz_documents-15-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The following components will be related to regression models and understanding their output.     The image below is a fitted line plot displaying the relationship between semiconductor electron mobility and the natural log of the density for real experimental data. This is polynomial regression and has an value of . The second part of the image below is a graph of the residual error between the fit and the real data. Based on these graphs, do you consider this a good model for the data? Explain.   Sample polynomial regression.       For a multiple linear regression model, we use multiple inputs, or features, for the fitting of the data. Consider the fit equation for Penguin data of After completing the regression, the model output the following:   Sample multiple linear regression.   What do the first two numbers of the output array mean? Using these numbers, what can you conclude about the impact of the bill length and bill depth on body mass? If the is 0.467, what do you think of the model? Explain.      Based on the following linear regression, what do you expect to be the approximate body mass of a penguin with a bill length of 56 mm?   Linear regression for bill length vs. body mass of palmer penguin data.     "
+},
+{
   "id": "final_project-2",
   "level": "1",
   "url": "final_project-2.html",
