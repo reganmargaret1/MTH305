@@ -3,89 +3,59 @@
 <worksheet>
     <title>Final Retake of Quiz 9 - MTH 305 - Regan</title>
 
-        <p>
-            This quiz covers regression models.
-            Read all <term>DIRECTIONS</term> carefully.
-            Good luck!
-        </p>
+    <p>
+        This quiz covers regression models.
+        Read all <term>DIRECTIONS</term> carefully.
+        Good luck!
+    </p>
 
-        <exercise>
-            <introduction>
+    <exercise>
+        <introduction>
+            <p>
+                You are told the following information:
+                <ul>
+                    <li>
+                        The <m>R^2</m> value for a linear regression of bill
+                        length vs.
+                        body mass is 0.448.
+                    </li>
+
+                    <li>
+                        The <m>R^2</m> value for a linear regression of bill
+                        depth vs.
+                        body mass is 0.517.
+                    </li>
+
+                    <li>
+                        The <m>R^2</m> value for a linear regression of flipper
+                        length vs.
+                        body mass is 0.494.
+                    </li>
+                </ul>
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
                 <p>
-                    The following components will be related to regression
-                    models and understanding their output.
+                    What is the best predictor of body mass?
+                    Explain.
                 </p>
-            </introduction>
+            </statement>
+        </task>
 
-            <task workspace="1in">
-                <statement>
-                    <p>
-                        The image below is a fitted line plot displaying the
-                        relationship between semiconductor electron mobility and
-                        the natural log of the density for real experimental
-                        data.
-                        This is polynomial regression and has an <m>R^2</m>
-                        value of <m>98.5\%</m>.
-                        The second part of the image below is a graph of the
-                        residual error between the fit and the real data.
-                        Based on these graphs, do you consider this a good model
-                        for the data?
-                        Explain.
-                    </p>
-
-                    <image source="images/09-quiz1.png" width="50%">
-                        <shortdescription>
-                            Sample polynomial regression.
-                        </shortdescription>
-                    </image>
-                </statement>
-            </task>
-
-            <task workspace="1in">
-                <statement>
-                    <p>
-                        For a multiple linear regression model, we use multiple
-                        inputs, or <q>features,</q> for the fitting of the data.
-                        Consider the fit equation for Penguin data of
-                        <md>
-                            \textrm{body\_mass\_g} = c_1*\textrm{bill\_length\_mm} + c_2*\textrm{bill\_depth\_mm} + b.
-                        </md>
-                        After completing the regression, the model output the
-                        following:
-                    </p>
-
-                    <image source="images/09-quiz2.png" width="50%">
-                        <shortdescription>
-                            Sample multiple linear regression.
-                        </shortdescription>
-                    </image>
-
-                    <p>
-                        What do the first two numbers of the output array mean?
-                        Using these numbers, what can you conclude about the
-                        impact of the bill length and bill depth on body mass?
-                        If the <m>R^2</m> is 0.467, what do you think of the
-                        model?
-                        Explain.
-                    </p>
-                </statement>
-            </task>
-
-            <task workspace="1in">
-                <statement>
-                    <p>
-                        Based on the following linear regression, what do you
-                        expect to be the approximate body mass of a penguin with
-                        a bill length of 56 mm?
-                    </p>
-
-                    <image source="images/09-quiz3.png" width="50%">
-                        <shortdescription>
-                            Linear regression for bill length vs.
-                            body mass of palmer penguin data.
-                        </shortdescription>
-                    </image>
-                </statement>
-            </task>
-        </exercise>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    For a multiple linear regression model:
+                    <md>
+                        body\_mass = c_1*bill\_length + c_2*bill\_depth + c_3*flipper\_length + b.
+                    </md>
+                    What do you expect to be the largest coefficient?
+                    Explain your reasoning and connect to your answer in Part
+                    (a).
+                </p>
+            </statement>
+        </task>
+    </exercise>
 </worksheet>
