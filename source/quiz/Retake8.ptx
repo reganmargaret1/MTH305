@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet>
+    <title>Final Retake of Quiz 8 - MTH 305 - Regan</title>
+
+    <p>
+        This quiz covers Markov chains.
+        Read all <term>DIRECTIONS</term> carefully.
+        Good luck!
+    </p>
+
+    <exercise>
+        <introduction>
+            <p>
+                A state diagram for a simple example is shown in the figure
+                below, using a directed graph to picture the state transitions.
+                The states represent whether a hypothetical stock market is
+                exhibiting a bull market, bear market, or stagnant market trend
+                during a given week.
+                According to the figure, a bull week is followed by another bull
+                week <m>90\%</m> of the time, a bear week <m>7.5\%</m> of the
+                time, and a stagnant week the other <m>2.5\%</m> of the time.
+                Label the state space such that column 1 = bull, column 2 =
+                bear, and column 3 = stagnant.
+            </p>
+        </introduction>
+
+        <task workspace="2in">
+            <statement>
+                <p>
+                    Create the appropriate probability transition matrix.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="2in">
+            <statement>
+                <p>
+                    Without being told the initial state, would you be able to
+                    determine the chance that it is a bull market on some week
+                    of the year?
+                    Explain the process you would use and why you are able to do
+                    this.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="2in">
+            <statement>
+                <p>
+                    What is the meaning of each component of the steady-state
+                    vector
+                    <m>\vec{q} = \left[\begin{array}{c} 0.625 \\ 0.3125 \\ 0.0625\end{array}\right]</m>
+                    in the context of the problem?
+                </p>
+            </statement>
+        </task>
+    </exercise>
+</worksheet>

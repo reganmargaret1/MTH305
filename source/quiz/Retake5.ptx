@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet>
+    <title>Final Retake of Quiz 5 - MTH 305 - Regan</title>
+
+    <p>
+        This quiz covers optimization of mathematical models.
+        Read all <term>DIRECTIONS</term> carefully.
+        Good luck!
+    </p>
+
+    <exercise workspace="5in">
+        <statement>
+            <p>
+                You are constructing a box for your cat to sleep in.
+                The plush material for the square bottom of the box costs
+                <m>\$5</m> per square foot and the material for the sides costs
+                <m>\$2</m> per square foot.
+                You need a box with volume 4 cubic feet.
+                Find the dimensions of the box that minimize cost.
+                Use <m>x</m> to represent the length of the side of the box.
+            </p>
+        </statement>
+    </exercise>
+</worksheet>

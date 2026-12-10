@@ -89,6 +89,11 @@
             <xi:include href="./quiz/7-quiz.ptx"/>
             <xi:include href="./quiz/8-quiz.ptx"/>
             <xi:include href="./quiz/9-quiz.ptx"/>
+            <xi:include href="./quiz/Retake3.ptx"/>
+            <xi:include href="./quiz/Retake5.ptx"/>
+            <xi:include href="./quiz/Retake7.ptx"/>
+            <xi:include href="./quiz/Retake8.ptx"/>
+            <xi:include href="./quiz/Retake9.ptx"/>
         </chapter>
 
     <chapter xml:id="final_project">

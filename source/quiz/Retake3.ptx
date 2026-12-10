@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet>
+    <title>Final Retake of Quiz 3 - MTH 305</title>
+
+    <p>
+        This quiz covers sensitivity of mathematical models.
+        Read all <term>DIRECTIONS</term> carefully.
+        Good luck!
+    </p>
+
+    <exercise>
+        <introduction>
+            <p>
+                Suppose <m>r</m> is a constant that represents the 
+                annual interest rate for an investment.  Your account
+                balance is given by
+                <md>
+                A = P(1 + r)^t,
+                </md>
+                where <m>P</m> is the initial investment and <m>t</m>
+                is the number of years you invest. 
+            </p>
+        </introduction>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Determine the sensitivity function <m>S(A,r)</m> that
+                    captures the sensitivity of the account balance, <m>A</m>,
+                     to changes in the annual interest rate, <m>r</m>.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    What is the sensitivity when <m>r = 0.05</m>, <m>P = 10,000</m>and
+                    <m>t = 10</m>?
+                    Interpret the meaning of your calculation in the context of
+                    the scenario.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    What conclusions can you make about how confident we can be
+                    in the output of this model?
+                </p>
+            </statement>
+        </task>
+    </exercise>
+</worksheet>
